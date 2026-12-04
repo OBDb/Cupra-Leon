@@ -4,8 +4,8 @@ test_cases:
     LEON_EOT: -1
   response: 77E0462202F39
 - expected_values:
-    LEON_EOT: 8
-  response: 77E0462202F42
+    LEON_EOT: 7
+  response: 77E0462202F41
 - expected_values:
     LEON_EOT: 197
   response: 77E0462202FFF
