@@ -4,5 +4,5 @@ test_cases:
     LEON_SOC: 19.2
   response: 17FE007B0462028C30
 - expected_values:
-    LEON_SOC: 92.8
-  response: 17FE007B0462028CE8
+    LEON_SOC: 100
+  response: 17FE007B0462028CFE
