@@ -4,6 +4,9 @@ test_cases:
     LEON_HVBAT_SOH: 82.931
   response: 7ED056251E039DF
 - expected_values:
+    LEON_HVBAT_SOH: 83.439
+  response: 7ED056251E039E3
+- expected_values:
     LEON_HVBAT_SOH: 83.947
   response: 7ED056251E039E7
 - expected_values:
